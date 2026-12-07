@@ -1,0 +1,41 @@
+text,label
+"Subject: Urgent: Verify your account Dear customer, we detected unusual activity on your bank account. Click the link below to verify your password and card number within 24 hours or your account will be suspended. http://secure-bank-login.xyz",spam
+"Subject: You have won! Congratulations, you are the winner of the international email lottery. To claim your prize of 1,000,000 dollars send your full name, address and bank account details to our claims agent.",spam
+Subject: Your PayPal account is limited We noticed suspicious sign in attempts. Confirm your identity immediately by entering your login and password at http://paypal-confirm.top to restore access.,spam
+Subject: Invoice attached - payment overdue Please find the attached invoice. Open the attachment and enable macros to view. Failure to pay immediately will result in legal action.,spam
+"Subject: Work from home opportunity Earn 500 dollars per day with no experience. Send a registration fee today to begin. Limited positions, act now!",spam
+Subject: Re: Your salary update HR notice: login with your company credentials here to view revised salary. http://hr-portal-update.info Failure to respond within 12 hours will block your access.,spam
+Subject: Cheap meds online Buy viagra and cialis without prescription. Best price guaranteed. Click here now www.pharma-deals.shop unsubscribe,spam
+Subject: Security alert from Microsoft Your mailbox is full and will be deleted. Verify your email password now to keep your account active. Click http://outlook-verify.link,spam
+Subject: Confidential business proposal I am a prince with 25 million dollars to transfer. I need your help and will give you 30 percent. Send your bank details urgently.,spam
+Subject: Amazon gift card reward You have been selected to receive a 500 dollar gift card. Complete this short survey and enter your card number to cover shipping.,spam
+Subject: Your package could not be delivered Click to schedule redelivery and pay a small customs fee of 2 dollars. http://track-parcel-now.cc Act now.,spam
+Subject: Tax refund notification You are eligible for a tax refund of 842 dollars. Submit your bank account and social security number to receive the funds immediately.,spam
+Subject: Final warning: account closure Your streaming subscription failed. Update your payment information immediately to avoid cancellation. http://billing-update.biz,spam
+Subject: Increase your followers and sales Get 10000 followers instantly. Special limited time discount. Click here and pay with crypto only.,spam
+Subject: IT department: password expires today Your password expires in 1 hour. Click to keep the same password. http://it-helpdesk-reset.xyz Do not ignore this message.,spam
+Subject: Investment guaranteed returns Double your money in 7 days with our crypto trading bot. Risk free. Deposit now to secure your slot before it closes.,spam
+"Subject: Donation request urgent Please help urgently, transfer money to this account today. God will bless you. Reply with your bank details to receive the reward.",spam
+Subject: Scholarship award notice You have won a full scholarship. Pay the processing fee of 100 dollars to release your award letter. Reply immediately.,spam
+Subject: Verify your Netflix billing Your payment was declined. Enter your card number and cvv to continue watching. http://netflix-billing.top,spam
+"Subject: Account suspended Dear user, we suspended your account due to policy violation. Click here to appeal and enter your password to verify ownership.",spam
+"Subject: Team meeting tomorrow Hi all, a reminder that our weekly project meeting is tomorrow at 10 am in room 204. Please bring your progress updates. Regards, Priya",ham
+"Subject: Assignment submission Dear students, please submit your machine learning assignment on the portal before Friday 5 pm. Late submissions will lose marks. Regards, Prof. Rao",ham
+"Subject: Lunch on Friday? Hey, do you want to grab lunch on Friday? The new cafe near campus looks good. Let me know what time works for you.",ham
+"Subject: Your invoice for November Hello, attached is the invoice for the web hosting you ordered in November. No action is needed, payment was received. Thank you for your business.",ham
+"Subject: Interview schedule Dear candidate, we would like to invite you for an interview on Wednesday at 11 am. Please confirm your availability. Best regards, HR team",ham
+"Subject: Project report feedback Hi Jasra, I read your draft report. The introduction is clear, but please add more detail to the methodology section. Thanks, Dr. Kumar",ham
+"Subject: Conference registration confirmed Thank you for registering for the AI workshop. Your seat is confirmed. The venue and schedule details are in the attached brochure. Regards, Organizing committee",ham
+Subject: Notes from today's class Please find the lecture notes attached. Let me know if anything is unclear and we can discuss in the next session. Thanks.,ham
+"Subject: Family function Dear all, we are planning a get together at our house on Sunday evening. Please let us know how many will join. Love, Aunty",ham
+"Subject: Re: Internship opportunity Thank you for your interest. We reviewed your resume and would like to discuss the role further. Are you available for a call this week? Regards, Recruiter",ham
+"Subject: Library book due The book you borrowed is due on the 15th. You can renew it online or at the front desk. Regards, College library",ham
+"Subject: Weekly newsletter This week in tech: new open source releases, tutorials on Python and a guide to building REST APIs. You can unsubscribe at any time from your account settings.",ham
+"Subject: Order confirmation Thank you for your order. Your package will be delivered in 3 to 5 business days. You can track the order from your account page. Regards, Customer support",ham
+"Subject: Hackathon details Dear participants, the hackathon starts at 9 am on Saturday. Please bring your laptops and chargers. Teams of four are allowed. See you there.",ham
+Subject: Meeting minutes Attached are the minutes from yesterday's discussion. Action items are highlighted. Please review and reply with any corrections by Thursday.,ham
+"Subject: Fee receipt Dear parent, we have received the semester fee. The receipt is attached for your records. Thank you, Accounts office",ham
+"Subject: Code review request Hi, I opened a pull request for the login module. Could you review it when you have time? The tests are passing. Thanks.",ham
+"Subject: Holiday notice The college will remain closed on Monday for the festival. Classes will resume on Tuesday as per the normal timetable. Regards, Principal",ham
+"Subject: Supplier quote Hello, thank you for the enquiry. Our quotation for 200 pieces of cotton fabric is attached. Delivery in two weeks. Please confirm if you want to proceed. Regards",ham
+Subject: Thanks for your help Just wanted to say thank you for helping me debug the Flask app yesterday. It works perfectly now. Cheers.,ham

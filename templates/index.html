@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Message & News Checker</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Is this message or story trustworthy?</h1>
+    <p>Paste an SMS, an email or a news article. The checker flags spam, phishing and fake news and shows which words drove the result.</p>
+  </header>
+
+  <section class="workspace">
+    <div class="input">
+      <div class="kinds" role="radiogroup" aria-label="Type of text">
+        <label><input type="radio" name="kind" value="auto" checked><span>Detect automatically</span></label>
+        <label><input type="radio" name="kind" value="sms"><span>SMS</span></label>
+        <label><input type="radio" name="kind" value="email"><span>Email</span></label>
+        <label><input type="radio" name="kind" value="news"><span>News</span></label>
+      </div>
+      <textarea id="text" rows="12" placeholder="Paste the text here"></textarea>
+      <div class="actions">
+        <button id="check">Check text</button>
+        <button id="clear" class="ghost" type="button">Clear</button>
+        <span class="examples">Try:
+          <a href="#" data-ex="sms">scam SMS</a>
+          <a href="#" data-ex="email">phishing email</a>
+          <a href="#" data-ex="news">fake news</a>
+        </span>
+      </div>
+    </div>
+
+    <aside id="result" class="result empty" aria-live="polite">
+      <p class="hint">Your result appears here.</p>
+    </aside>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

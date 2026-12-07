@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+models/*.joblib
+.env
+data/sms/*.csv
+data/email/*.csv
+data/news/*.csv
